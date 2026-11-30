@@ -1,20 +1,16 @@
 metadata:
-  last_updated: '2026-10-17'
+  last_updated: '2026-11-30'
 papers:
   n5tqnzUAAAAJ:9yKSN-GCB0IC:
     citations: 0
     title: "MAPLE\u2013MAsking words to generate blackout Poetry using sequence-to-sequence LEarning"
     year: '2021'
-  n5tqnzUAAAAJ:IjCSPb-OGe4C:
-    citations: 0
-    title: Can LLMs  Math? -- Exploring the Pitfalls in Mathematical Reasoning
-    year: '2025'
   n5tqnzUAAAAJ:Tyk-4Ss8FVUC:
     citations: 2
     title: 'Cmlformer: A dual decoder transformer with switching point learning for code-mixed language modeling'
     year: '2025'
   n5tqnzUAAAAJ:W7OEmFMy1HYC:
-    citations: 2
+    citations: 3
     title: Can llms understand math? exploring the pitfalls in mathematical reasoning
     year: '2025'
   n5tqnzUAAAAJ:Y0pCki6q_DkC:
@@ -22,8 +18,8 @@ papers:
     title: Training for Compositional Sensitivity Reduces Dense Retrieval Generalization
     year: '2026'
   n5tqnzUAAAAJ:YsMSGLbcyi4C:
-    citations: 1
-    title: Closing the Calibration Gap in Semantic Caching
+    citations: 6
+    title: Closing the Operational Gap in Semantic Caching
     year: '2026'
   n5tqnzUAAAAJ:qjMakFHDy7sC:
     citations: 1
@@ -33,7 +29,3 @@ papers:
     citations: 12
     title: Analysis of kepler objects of interest using machine learning for exoplanet identification
     year: '2021'
-  n5tqnzUAAAAJ:zYLM7Y9cAGgC:
-    citations: 0
-    title: Can LLMs  Math? -- Exploring the Pitfalls in Mathematical Reasoning
-    year: '2025'
