@@ -79,7 +79,7 @@ commands. First navigate to the right directory and then convert the required fi
 
 ```
 cd /opt/spark/bin
-sudo chmod +x pyspark 
+sudo chmod +x pyspark
 sudo chmod +x spark-shell
 ```
 

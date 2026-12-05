@@ -12,7 +12,10 @@
             </h3>
             <div class="course-meta">
               {% if talk.venue %}
-                <span class="course-instructor">{{ talk.venue }}{% if talk.location %}, {{ talk.location }}{% endif %}</span>
+                <span class="course-instructor">
+                  {{- talk.venue -}}
+                  {%- if talk.location %}, {{ talk.location }}{% endif -%}
+                </span>
               {% endif %}
             </div>
             {% if talk.description %}

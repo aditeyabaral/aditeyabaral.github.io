@@ -229,11 +229,11 @@ Replace the existing configuration tags with the
 following
 
 ```
-<configuration> 
-<property> 
-  <name>mapreduce.framework.name</name> 
-  <value>yarn</value> 
-</property> 
+<configuration>
+<property>
+  <name>mapreduce.framework.name</name>
+  <value>yarn</value>
+</property>
 </configuration>
 ```
 
@@ -269,7 +269,7 @@ following
   <value>0</value>
 </property>
 <property>
-  <name>yarn.nodemanager.env-whitelist</name>   
+  <name>yarn.nodemanager.env-whitelist</name>
   <value>JAVA_HOME,HADOOP_COMMON_HOME,HADOOP_HDFS_HOME,HADOOP_CONF_DIR,CLASSPATH_PERPEND_DISTCACHE,HADOOP_YARN_HOME,HADOOP_MAPRED_HOME</value>
 </property>
 </configuration>
