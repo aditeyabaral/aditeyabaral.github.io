@@ -29,7 +29,8 @@ layout: default
               target="_blank"
               rel="noopener noreferrer"
               class="ml-3"
-            ><i class="fa-solid fa-brain"></i> ML</a>
+              ><i class="fa-solid fa-brain"></i> ML</a
+            >
           {% endif %}
           {% if page.swe_pdf %}
             <a
@@ -41,7 +42,8 @@ layout: default
               target="_blank"
               rel="noopener noreferrer"
               class="ml-3"
-            ><i class="fa-solid fa-code"></i> SWE</a>
+              ><i class="fa-solid fa-code"></i> SWE</a
+            >
           {% endif %}
           <a
             {% if page.cv_pdf contains '://' %}
@@ -52,7 +54,8 @@ layout: default
             target="_blank"
             rel="noopener noreferrer"
             class="ml-3"
-          ><i class="fa-solid fa-graduation-cap"></i> CV</a>
+            ><i class="fa-solid fa-graduation-cap"></i> CV</a
+          >
         </span>
       {% endif %}
     </h1>
@@ -204,7 +207,11 @@ layout: default
               {% elsif section_title == 'References' %}
                 {% assign entries = section_entries %}
                 {% include cv/references.liquid %}
-              {% elsif section_title == 'Services and Volunteering' or section_title == 'Service' or section_title == 'Volunteering' or section_title == 'Teaching' %}
+              {% elsif section_title == 'Services and Volunteering'
+                or section_title == 'Service'
+                or section_title == 'Volunteering'
+                or section_title == 'Teaching'
+              %}
                 {% assign entries = section_entries %}
                 {% include cv/awards.liquid %}
               {% else %}

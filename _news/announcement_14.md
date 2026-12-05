@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Preprint titled "Can LLMs *understand* Math? -- Exploring the Pitfalls in Mathematical Reasoning" released on arXiv.
+Preprint titled "Can LLMs _understand_ Math? -- Exploring the Pitfalls in Mathematical Reasoning" released on arXiv.
