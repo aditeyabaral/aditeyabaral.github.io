@@ -32,6 +32,12 @@ cv:
         location: Plano, USA
         start_date: "Aug '26"
         end_date: Present
+        highlights:
+          - "Design and deploy domain-specific coding agents that encode data-pipeline rules across credit portfolios, with shared instructions, reusable skills, and persistent agent memory to help developers investigate data-quality issues and trace lineage."
+          - "Build and deploy conversational AI agents, letting business users query credit data, lineage, and definitions in plain English, through Model Context Protocol (MCP) servers with read-only, least-privilege access to production data catalogs."
+          - "Build benchmark suites graded against the actual resolutions of real business queries, comparing agents on accuracy, latency, TTFT, and token usage, and present SOPs for agentic harness design and real-world evaluation to other engineering teams."
+          - "Automate data-lineage tracing for model inputs used in CCAR and CECL, mapping each attribute to its sources and transformations via SQL parsing and pandas runtime instrumentation, and publish offline LLM-written rule summaries."
+          - "Design normalized schemas for new and existing datasets with quant modeling teams for model development and backtesting, run root-cause analyses of production data-quality issues, and drive source-level fixes with model owners and data providers."
 
       - position: Applied Research Scientist Intern
         name: "Redis, LangCache"
@@ -118,10 +124,12 @@ cv:
     Skills:
       - name: Languages
         keywords: [Python, Scala, Java, "C/C++", Groovy, SQL, LaTeX]
+      - name: LLM/Agent Tooling
+        keywords: [MCP, GitHub Copilot Agents, Agent Evals, vLLM, LMCache, RedisVL, FAISS, RAG, Semantic Caching]
       - name: ML/Stats Libraries
-        keywords: [PyTorch, TensorFlow, HuggingFace, WandB, vLLM, FAISS, pandas, NumPy, scikit-learn, matplotlib]
+        keywords: [PyTorch, TensorFlow, HuggingFace, WandB, pandas, NumPy, scikit-learn, matplotlib]
       - name: "AI/ML Techniques"
-        keywords: [Representation Learning, Mechanistic Interpretability, Transfer Learning, Language Models, RAG]
+        keywords: [Mechanistic Interpretability, Representation Learning, Pretraining, Fine-tuning, Training Dynamics]
       - name: Big Data/Cloud
         keywords: [Hadoop, Kafka, Zookeeper, Spark, Flink, Iceberg, Pinot, Redis, ELK]
       - name: Frameworks/Tools
@@ -170,7 +178,7 @@ cv:
         summary: "Faculty: KV Subramaniam, Prafullata K Auradkar, Animesh Giri. Designed and graded coursework, assignments and projects, and delivered hands-on sessions on Hadoop and Spark for a class of 600+ enrolled students for the undergraduate Big Data course."
 
     Services and Volunteering:
-      - title: "Research Advisor, Summer Internship — Center for Cloud Computing & Big Data"
+      - title: "Research Advisor — Center for Cloud Computing & Big Data"
         date: "2026"
         awarder: PES University
         summary: "Led the mechanistic interpretability group, advising teams on distinct projects that train small transformers to study grokking, activation patching, and circuit-level learning and inference dynamics."
